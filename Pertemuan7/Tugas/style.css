@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    background: #e6eff0;
+    color: #12343b;
+    line-height: 1.5
+}
+
+header {
+    background: #12343b;
+    color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 10px dashed #f2b705
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.6rem, 5vw, 2.4rem)
+}
+
+main {
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 0 16px
+}
+
+form {
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px
+}
+
+.field {
+    display: block;
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0
+}
+
+.field>label,
+legend {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    padding: 0
+}
+
+fieldset label {
+    display: block;
+    padding: 4px 0
+}
+
+input:not([type=radio]):not([type=checkbox]),
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 2px solid #8aa5aa;
+    border-radius: 6px
+}
+
+:focus-visible {
+    outline: 3px solid #f2b705;
+    outline-offset: 2px
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+    border-color: #b3261e !important
+}
+
+.error {
+    display: none;
+    color: #b3261e;
+    font-weight: bold
+}
+
+button {
+    font: inherit;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #12343b;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #fff;
+    color: #12343b
+}
+
+button[type=submit] {
+    background: #12343b;
+    color: #fff
+}
+
+.field:has(:user-invalid) .error {
+    display: block
+}
+
+@media(max-width:480px) {
+    form {
+        padding: 16px
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 8px
+    }
+}

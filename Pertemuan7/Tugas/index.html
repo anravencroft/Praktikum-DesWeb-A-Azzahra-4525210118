@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrasi Temu Desain Web 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Temu Desain Web 2027</h1>
+    <p>Workshop sehari tentang HTML, CSS, dan aksesibilitas. Isi data di bawah untuk mendaftar.</p>
+  </header>
+  <main>
+    <!-- action="#" hanya sementara: ganti dengan URL backend -->
+    <form id="form" action="#" method="post" enctype="multipart/form-data">
+      <p>Semua isian wajib diisi.</p>
+
+      <div class="field">
+        <label for="nama">Nama lengkap</label>
+        <input type="text" id="nama" name="nama" required pattern="[A-Za-z .']{3,50}" autocomplete="name">
+        <small class="error" id="err-nama">Isi 3–50 karakter: huruf, spasi, titik, atau apostrof.</small>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="nama@contoh.com"
+          pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" autocomplete="email">
+        <small class="error" id="err-email">Isi email seperti nama@contoh.com.</small>
+      </div>
+      <div class="field">
+        <label for="telepon">Nomor telepon (10–13 digit, diawali 08)</label>
+        <input type="tel" id="telepon" name="telepon" required inputmode="numeric" pattern="08[0-9]{8,11}">
+        <small class="error" id="err-telepon">Isi 10–13 digit angka, diawali 08.</small>
+      </div>
+
+      <fieldset class="field">
+        <legend>Jenis tiket</legend>
+        <label><input type="radio" name="tiket" value="mahasiswa" required> Mahasiswa</label>
+        <label><input type="radio" name="tiket" value="umum"> Umum</label>
+        <small class="error" id="err-tiket">Pilih jenis tiket.</small>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>Sesi yang diminati (boleh lebih dari satu)</legend>
+        <label><input type="checkbox" name="sesi" value="html"> HTML semantik</label>
+        <label><input type="checkbox" name="sesi" value="css"> CSS layout</label>
+        <label><input type="checkbox" name="sesi" value="a11y"> Aksesibilitas</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="sumber">Tahu acara ini dari mana?</label>
+        <select id="sumber" name="sumber" required>
+          <option value="">Pilih salah satu</option>
+          <option>Media sosial</option>
+          <option>Teman</option>
+          <option>Kampus</option>
+        </select>
+        <small class="error" id="err-sumber">Pilih salah satu sumber.</small>
+      </div>
+      <div class="field">
+        <label for="alasan">Alasan ikut (10–200 karakter)</label>
+        <textarea id="alasan" name="alasan" rows="3" required minlength="10" maxlength="200"></textarea>
+        <small class="error" id="err-alasan">Isi alasan 10–200 karakter.</small>
+      </div>
+      <div class="field">
+        <label for="bukti">Upload kartu identitas (JPG, PNG, atau PDF, maks. 2 MB)</label>
+        <input type="file" id="bukti" name="bukti" required accept=".jpg,.jpeg,.png,.pdf">
+        <small class="error" id="err-bukti">Upload file identitas.</small>
+      </div>
+
+      <div class="field">
+        <label><input type="checkbox" name="setuju" required> Data yang saya isi benar</label>
+        <small class="error" id="err-setuju">Centang persetujuan ini.</small>
+      </div>
+
+      <button type="submit">Daftar</button>
+      <button type="reset">Kosongkan form</button>
+    </form>
+  </main>
+</body>
+
+</html>

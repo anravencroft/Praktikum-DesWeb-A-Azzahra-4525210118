@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Pesan sushi, ramen, takoyaki, dan hidangan Jepang lainnya langsung dari Sakura House." />
+  <title>Pesan Makanan | Sakura House</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Sakura House, beranda">
+        <span class="brand-mark" aria-hidden="true">桜</span>
+        <span>Sakura House</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html#beranda">Beranda</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#menu">Menu</a>
+        <a href="index.html#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <h1 class="page-title">Pesan Makanan</h1>
+      <p class="order-intro">
+        Isi data diri, pilih menu favoritmu, lalu kirim pesanan. Kami akan
+        menyiapkannya sesuai waktu yang kamu pilih.
+      </p>
+
+      <form id="orderForm" class="order-form" action="pesan.html" method="get">
+        <!-- 1. Data pelanggan -->
+        <section class="form-panel section-panel" aria-labelledby="lbl-data">
+          <h2 id="lbl-data" class="section-label">Data Pelanggan</h2>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="nama">Nama pelanggan</label>
+              <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Contoh: Siti Aisyah"
+                minlength="3" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="field">
+              <label for="telepon">Nomor telepon</label>
+              <input type="tel" id="telepon" name="telepon" autocomplete="tel" inputmode="tel"
+                placeholder="081234567890" pattern="(\+62|62|0)8[0-9]{8,11}"
+                title="Nomor HP Indonesia tanpa spasi, contoh: 081234567890" required />
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Pilihan menu -->
+        <section class="form-panel section-panel" aria-labelledby="lbl-menu">
+          <h2 id="lbl-menu" class="section-label">Pilih Menu</h2>
+          <div class="pick-list" id="pickList">
+            <article class="pick-card" data-id="onigiri" data-name="Onigiri" data-price="30500">
+              <img src="images/4b06d04983d6703dd224ffbedf521467305b431d.jpg" alt="Onigiri" />
+              <div>
+                <h3>Onigiri</h3>
+                <p class="price">Rp. 30.500</p>
+                <label class="qty"><span>Jumlah</span><input type="number" class="qty-input" name="onigiri" min="0"
+                    max="20" step="1" value="0" inputmode="numeric" aria-label="Jumlah Onigiri" /></label>
+              </div>
+            </article>
+            <article class="pick-card" data-id="ramen" data-name="Ramen" data-price="35000">
+              <img src="images/7f8044870bafff413f6d1b5aa2dd750b27dee3c8.jpg" alt="Ramen" />
+              <div>
+                <h3>Ramen</h3>
+                <p class="price">Rp. 35.000</p>
+                <label class="qty"><span>Jumlah</span><input type="number" class="qty-input" name="ramen" min="0"
+                    max="20" step="1" value="0" inputmode="numeric" aria-label="Jumlah Ramen" /></label>
+              </div>
+            </article>
+            <article class="pick-card" data-id="takoyaki" data-name="Takoyaki" data-price="25000">
+              <img src="images/f6080f950c85b9330d21ffb300bef36447f96ac9.jpg" alt="Takoyaki" />
+              <div>
+                <h3>Takoyaki</h3>
+                <p class="price">Rp. 25.000</p>
+                <label class="qty"><span>Jumlah</span><input type="number" class="qty-input" name="takoyaki" min="0"
+                    max="20" step="1" value="0" inputmode="numeric" aria-label="Jumlah Takoyaki" /></label>
+              </div>
+            </article>
+            <article class="pick-card" data-id="omurice" data-name="Omurice" data-price="30000">
+              <img src="images/c4b51712dc78848ce265ce5e1e850274052d2798.jpg" alt="Omurice" />
+              <div>
+                <h3>Omurice</h3>
+                <p class="price">Rp. 30.000</p>
+                <label class="qty"><span>Jumlah</span><input type="number" class="qty-input" name="omurice" min="0"
+                    max="20" step="1" value="0" inputmode="numeric" aria-label="Jumlah Omurice" /></label>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. Input tambahan -->
+        <section class="form-panel section-panel" aria-labelledby="lbl-detail">
+          <h2 id="lbl-detail" class="section-label">Detail Pesanan</h2>
+          <div class="field-grid">
+            <fieldset class="field full">
+              <legend>Cara menikmati</legend>
+              <div class="choice-row">
+                <label class="choice"><input type="radio" name="tipe" value="Makan di tempat" checked /><span>Makan di
+                    tempat</span></label>
+                <label class="choice"><input type="radio" name="tipe" value="Bawa pulang" /><span>Bawa
+                    pulang</span></label>
+                <label class="choice"><input type="radio" name="tipe" value="Antar ke alamat" /><span>Antar ke
+                    alamat</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field" id="boxMeja">
+              <label for="jumlahOrang">Jumlah orang <span class="hint">(jika makan di tempat)</span></label>
+              <select id="jumlahOrang" name="jumlahOrang">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6+</option>
+              </select>
+            </div>
+
+            <div class="field full" id="boxAlamat">
+              <label for="alamat">Alamat pengantaran <span class="hint">(isi jika pilih diantar)</span></label>
+              <textarea id="alamat" name="alamat" placeholder="Nama jalan, nomor rumah, patokan"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="tanggal">Tanggal</label>
+              <input type="date" id="tanggal" name="tanggal" required />
+            </div>
+            <div class="field">
+              <label for="jam">Jam</label>
+              <input type="time" id="jam" name="jam" min="10:00" max="21:30" required />
+              <span class="hint">Buka setiap hari, 10.00 – 22.00</span>
+            </div>
+
+            <fieldset class="field full">
+              <legend>Tingkat pedas</legend>
+              <div class="choice-row">
+                <label class="choice"><input type="radio" name="pedas" value="Tidak pedas" checked /><span>Tidak
+                    pedas</span></label>
+                <label class="choice"><input type="radio" name="pedas" value="Sedang" /><span>Sedang</span></label>
+                <label class="choice"><input type="radio" name="pedas" value="Pedas" /><span>Pedas</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="bayar">Metode pembayaran</label>
+              <select id="bayar" name="bayar">
+                <option>Tunai</option>
+                <option>QRIS</option>
+                <option>Transfer bank</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="catatan">Catatan untuk dapur <span class="hint">(opsional)</span></label>
+              <textarea id="catatan" name="catatan" placeholder="Contoh: tanpa telur, alergi kacang"></textarea>
+            </div>
+          </div>
+        </section>
+        <div class="form-actions">
+          <button class="btn" type="submit">Kirim pesanan</button>
+          <button class="btn ghost" type="reset">Kosongkan</button>
+        </div>
+      </form>
+    </main>
+
+    <footer id="kontak" class="site-footer">
+      <div class="footer-content">
+        <div class="social-links">
+          <a class="footer-brand" href="index.html#beranda">Sakura House</a>
+          <a href="https://instagram.com/sakura_house">◎ &nbsp;@sakura_house</a>
+          <a href="https://x.com/sakura_house">𝕏 &nbsp;@sakura_house</a>
+          <a href="https://tiktok.com/@sakura_house">♪ &nbsp;@sakura_house</a>
+        </div>
+        <address class="contact-info">
+          <h2>Hubungi Kami</h2>
+          <a href="tel:+622123331221">Phone: 021 233 1221</a>
+          <p>Alamat: Jl. Lenteng Agung</p>
+        </address>
+      </div>
+      <p class="copyright">&copy;2026 Sakura House</p>
+    </footer>
+  </div>
+</body>
+
+</html>
