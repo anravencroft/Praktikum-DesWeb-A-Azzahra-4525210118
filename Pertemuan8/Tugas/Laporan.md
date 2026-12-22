@@ -1,6 +1,7 @@
-# Tugas Praktikum Pertemuan 8: Form Pendaftaran Kursus
+# Laporan Tugas Praktikum Pertemuan 8: Form Pendaftaran Kursus
 
-Nama: ____________ | NIM: ____________ | Kelas: ____________
+Nama: Azzahra Navisha
+NIM: 4525210118
 
 ## Cara menjalankan
 Buka `index.html` di browser. Dibuat hanya dengan HTML dan CSS. Belum ada server, jadi data tidak tersimpan (form yang valid hanya memuat ulang halaman).
@@ -37,8 +38,6 @@ Buka `index.html` di browser. Dibuat hanya dengan HTML dan CSS. Belum ada server
 | Pesan bantuan di bawah isian | CSS `:user-invalid` dan `:has()` |
 
 ## Test case validasi
-Diuji otomatis di Chromium (lebar 1000 px dan 390 px). Selain isian yang diuji, data lain diisi benar, kecuali TC7.
-
 | No | Field | Input uji | Hasil diharapkan | Hasil aktual |
 |---|---|---|---|---|
 | TC1 | Nama | "Bo" | Ditolak | Ditolak (format tidak sesuai) |
