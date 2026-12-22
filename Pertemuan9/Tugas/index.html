@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Dashboard Akademik</title>
+   <!-- Bootstrap 5.3.8 -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- CSS sendiri -->
+   <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+   <!-- =========================
+      HEADER
+      ========================= -->
+   <header class="bg-primary text-white py-4">
+      <div class="container">
+         <h1 class="h3 mb-1">
+            Dashboard Akademik
+         </h1>
+         <p class="mb-0">
+            Ringkasan data mahasiswa semester berjalan
+         </p>
+      </div>
+   </header>
+   <!-- =========================
+      MAIN CONTENT
+      ========================= -->
+   <main class="container my-5">
+      <!-- =========================
+         STATISTIC CARDS
+         ========================= -->
+      <div class="row g-3 mb-4">
+         <div class="col-12 col-md-6 col-lg-3">
+            <div class="card shadow-sm h-100">
+               <div class="card-body">
+                  <p class="text-secondary mb-1">
+                     Total Mahasiswa
+                  </p>
+                  <h3 class="mb-0 text-primary">
+                     10
+                  </h3>
+               </div>
+            </div>
+         </div>
+         <div class="col-12 col-md-6 col-lg-3">
+            <div class="card shadow-sm h-100">
+               <div class="card-body">
+                  <p class="text-secondary mb-1">
+                     Mahasiswa Aktif
+                  </p>
+                  <h3 class="mb-0 text-success">
+                     8
+                  </h3>
+               </div>
+            </div>
+         </div>
+         <div class="col-12 col-md-6 col-lg-3">
+            <div class="card shadow-sm h-100">
+               <div class="card-body">
+                  <p class="text-secondary mb-1">
+                     Mahasiswa Cuti
+                  </p>
+                  <h3 class="mb-0 text-warning">
+                     2
+                  </h3>
+               </div>
+            </div>
+         </div>
+         <div class="col-12 col-md-6 col-lg-3">
+            <div class="card shadow-sm h-100">
+               <div class="card-body">
+                  <p class="text-secondary mb-1">
+                     Program Studi
+                  </p>
+                  <h3 class="mb-0">
+                     3
+                  </h3>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- =========================
+         TABEL
+         ========================= -->
+      <div class="card shadow-sm">
+         <div class="card-header bg-white py-3">
+            <h2 class="h5 mb-0">
+               Data Mahasiswa
+            </h2>
+         </div>
+         <div class="card-body">
+            <!-- Tabel responsive -->
+            <div class="table-responsive">
+               <table class="table table-striped table-hover align-middle">
+                  <thead class="table-dark">
+                     <tr>
+                        <th>No.</th>
+                        <th>NIM</th>
+                        <th>Nama</th>
+                        <th>Program Studi</th>
+                        <th>Angkatan</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     <tr>
+                        <td>1</td>
+                        <td>20260001</td>
+                        <td>Andi Pratama</td>
+                        <td>Teknik Informatika</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>2</td>
+                        <td>20260002</td>
+                        <td>Bunga Lestari</td>
+                        <td>Teknik Industri</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>3</td>
+                        <td>20260003</td>
+                        <td>Citra Ayu</td>
+                        <td>Teknik Informatika</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-warning">
+                              Cuti
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>4</td>
+                        <td>20260004</td>
+                        <td>Dimas Saputra</td>
+                        <td>Teknik Mesin</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>5</td>
+                        <td>20260005</td>
+                        <td>Fajar Nugraha</td>
+                        <td>Teknik Industri</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>6</td>
+                        <td>20260006</td>
+                        <td>Gita Permata</td>
+                        <td>Teknik Informatika</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>7</td>
+                        <td>20260007</td>
+                        <td>Hendra Wijaya</td>
+                        <td>Teknik Mesin</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>8</td>
+                        <td>20260008</td>
+                        <td>Intan Maharani</td>
+                        <td>Teknik Industri</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-warning">
+                              Cuti
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>9</td>
+                        <td>20260009</td>
+                        <td>Joko Susilo</td>
+                        <td>Teknik Mesin</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td>10</td>
+                        <td>20260010</td>
+                        <td>Kartika Dewi</td>
+                        <td>Teknik Informatika</td>
+                        <td>2026</td>
+                        <td>
+                           <span class="badge text-bg-success">
+                              Aktif
+                           </span>
+                        </td>
+                        <td>
+                           <button class="btn btn-sm btn-primary">
+                              Detail
+                           </button>
+                        </td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+      </div>
+   </main>
+   <!-- =========================
+      FOOTER
+      ========================= -->
+   <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+         <p class="mb-0">
+            &copy; 2026 Praktikum Desain Web
+         </p>
+      </div>
+   </footer>
+   <!-- Bootstrap JS -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
