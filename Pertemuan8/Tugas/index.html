@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Kursus Desain Web</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Kursus Desain Web</h1>
+        <p>Belajar HTML, CSS, dan Bootstrap dari nol. Isi formulir untuk mendaftar.</p>
+    </header>
+    <main>
+        <!-- action="#" hanya sementara: ganti dengan URL backend -->
+        <form action="#" method="post" enctype="multipart/form-data">
+            <p>Semua isian wajib diisi, kecuali materi tambahan.</p>
+
+            <div class="field">
+                <label for="nama">Nama lengkap</label>
+                <input type="text" id="nama" name="nama" required pattern="[A-Za-z .']{3,50}" autocomplete="name">
+                <small class="error">Isi 3–50 karakter: huruf, spasi, titik, atau apostrof.</small>
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="nama@contoh.com"
+                    pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" autocomplete="email">
+                <small class="error">Isi email seperti nama@contoh.com.</small>
+            </div>
+            <div class="field">
+                <label for="telepon">Nomor WhatsApp (10–13 digit, diawali 08)</label>
+                <input type="tel" id="telepon" name="telepon" required pattern="08[0-9]{8,11}" inputmode="numeric">
+                <small class="error">Isi 10–13 digit angka, diawali 08.</small>
+            </div>
+
+            <fieldset class="field">
+                <legend>Paket belajar</legend>
+                <label><input type="radio" name="paket" value="reguler" required> Reguler (8 pertemuan)</label>
+                <label><input type="radio" name="paket" value="intensif"> Intensif (4 pertemuan)</label>
+                <small class="error">Pilih salah satu paket.</small>
+            </fieldset>
+
+            <fieldset class="field">
+                <legend>Materi tambahan (opsional)</legend>
+                <label><input type="checkbox" name="materi" value="bootstrap"> Bootstrap</label>
+                <label><input type="checkbox" name="materi" value="uiux"> Dasar UI/UX</label>
+                <label><input type="checkbox" name="materi" value="portofolio"> Portofolio</label>
+            </fieldset>
+
+            <div class="field">
+                <label for="kelas">Jadwal kelas</label>
+                <select id="kelas" name="kelas" required>
+                    <option value="">Pilih jadwal</option>
+                    <option>Senin–Rabu, 19.00</option>
+                    <option>Sabtu pagi, 09.00</option>
+                    <option>Minggu siang, 13.00</option>
+                </select>
+                <small class="error">Pilih salah satu jadwal.</small>
+            </div>
+            <div class="field">
+                <label for="motivasi">Motivasi ikut kursus (minimal 20 karakter)</label>
+                <textarea id="motivasi" name="motivasi" rows="3" required minlength="20" maxlength="300"></textarea>
+                <small class="error">Tulis minimal 20 karakter.</small>
+            </div>
+            <div class="field">
+                <label for="bukti">Upload bukti pembayaran (JPG, PNG, atau PDF, maks. 2 MB)</label>
+                <input type="file" id="bukti" name="bukti" required accept=".jpg,.jpeg,.png,.pdf">
+                <small class="error">Upload bukti pembayaran.</small>
+            </div>
+            <div class="field">
+                <label><input type="checkbox" name="setuju" required> Saya menyetujui syarat dan ketentuan
+                    kursus</label>
+                <small class="error">Centang persetujuan ini.</small>
+            </div>
+
+            <button type="submit">Daftar</button>
+            <button type="reset">Kosongkan form</button>
+            <button type="button">Bantuan</button>
+        </form>
+    </main>
+</body>
+
+</html>
