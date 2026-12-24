@@ -1,4 +1,4 @@
-# Laporan Tugas Praktikum Pertemuan [isi nomor]: Website Selaras Coffee
+# Laporan Tugas Praktikum Pertemuan 10: Website Selaras Coffee
 
 Nama: Azzahra Navisha
 NIM: 4525210118
@@ -68,33 +68,33 @@ Navbar, hero dengan tombol Pesan Sekarang, promo, dan awal daftar produk. Di HP,
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/beranda-desktop.png" width="420"> | <img src="screenshots/beranda-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/bbf973bd-4724-4d36-a3f6-f9f1781c90b7" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/2eb219fb-15b0-40d0-8b62-9446017941c3" /> |
 
 ### Beranda seluruh halaman
 Tiga kartu produk berjajar di desktop dan bertumpuk di HP, lalu footer.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/beranda-penuh-desktop.png" width="420"> | <img src="screenshots/beranda-penuh-mobile.png" width="220"> |
+| <img width="1280" height="1164" alt="image" src="https://github.com/user-attachments/assets/cb5f9e9b-8bc7-4172-a244-a10a212026f8" /> | <img width="390" height="2236" alt="image" src="https://github.com/user-attachments/assets/5e40c7ad-48ea-4dc2-bb3d-555ef3a42829" /> |
 
 ### Modal ketentuan
 Muncul setelah Pesan Sekarang ditekan, berisi tiga ketentuan serta tombol Batal dan Saya Mengerti.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/modal-desktop.png" width="420"> | <img src="screenshots/modal-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/afee1b2e-c588-4565-a447-9c25d2890e7e" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/e8fbab81-826a-4ad5-9349-57422fed214d" /> |
 
 ### Halaman kontak
 Form berada di tengah pada desktop dan selebar layar di HP.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/kontak-desktop.png" width="420"> | <img src="screenshots/kontak-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/a6ee8a95-bac6-4df1-9950-8d414ed86d23" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/2682c8b3-d16a-45fb-ab61-02d4038a170d" /> |
 
 ### Menu mobile
 Tombol menu dibuka sehingga tautan Beranda, Produk, dan Kontak terlihat.
 
-<img src="screenshots/menu-mobile.png" width="220">
+<img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/c449fc32-2ead-4e5b-a63f-1d05fb3b97c4" />
 
 ## Screenshot skenario uji
 ### TC1: Nama kosong
@@ -102,46 +102,46 @@ Field Nama dikosongkan, dua isian lain diisi. Browser menahan pengiriman dan men
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC1-desktop.png" width="420"> | <img src="screenshots/TC1-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/8e730de4-860b-4d26-a3eb-1b79d484b90c" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/caff7674-b98b-4db3-b314-c4d8daedef44" /> |
 
 ### TC2: Email tanpa @
 Email diisi "budi.contoh.com". Browser menolak dan menjelaskan bahwa tanda @ tidak ada.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC2-desktop.png" width="420"> | <img src="screenshots/TC2-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/b82d4a9c-ff5a-4cee-9dd0-76bb900e2821" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/6b676872-e26d-449b-a56a-622f9e826d91" /> |
 
 ### TC3: Email tanpa domain lengkap (lolos)
 Email diisi "budi@contoh". Gambar diambil sebelum tombol Kirim ditekan. Tidak muncul pesan error dan data terkirim, karena `type="email"` tidak mewajibkan titik pada domain.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC3-desktop.png" width="420"> | <img src="screenshots/TC3-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/4f5f5fb6-34e0-4e26-a3ef-cdcda6652804" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/ce4455db-c8aa-4773-b970-bcb4d33848f2" /> |
 
 ### TC4: Pesan kosong
 Nama dan email benar, Pesan kosong. Pesan wajib isi muncul pada textarea.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC4-desktop.png" width="420"> | <img src="screenshots/TC4-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/c888c6d2-997b-45fe-8a52-058eed9ea971" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/c2594838-3638-45a3-8660-fb2abcaeff32" /> |
 
 ### TC5: Form kosong
 Semua isian kosong. Ketiga isian tidak valid, tetapi browser hanya menampilkan pesan pada isian pertama (Nama).
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC5-desktop.png" width="420"> | <img src="screenshots/TC5-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/7080ce7e-8681-4723-804c-97e1e0fae9c6" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/d07b2fa3-d8cf-443e-a955-080b3501f6d6" /> |
 
 ### TC6: Hanya spasi (lolos)
 Nama dan Pesan diisi spasi saja. Gambar diambil sebelum tombol Kirim ditekan. Data tetap terkirim karena `required` menganggap spasi sebagai isi.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC6-desktop.png" width="420"> | <img src="screenshots/TC6-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/2957002b-d5d0-486e-b2e4-4192afac879e" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/a5139cca-f59a-4d2f-a9b0-9c96f2baf215" /> |
 
 ### TC7: Data benar
 Semua isian benar (gambar sebelum dikirim). Form diterima dan dikirim.
 
 | Desktop | Mobile |
 |---|---|
-| <img src="screenshots/TC7-desktop.png" width="420"> | <img src="screenshots/TC7-mobile.png" width="220"> |
+| <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/d003e947-bf28-4407-ad24-d4fc26426bc1" /> | <img width="390" height="844" alt="image" src="https://github.com/user-attachments/assets/25d5e51b-3ff2-45a6-9109-a4236042b932" /> |
