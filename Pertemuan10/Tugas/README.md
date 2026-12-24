@@ -1,0 +1,147 @@
+# Laporan Tugas Praktikum Pertemuan [isi nomor]: Website Selaras Coffee
+
+Nama: Azzahra Navisha
+NIM: 4525210118
+
+## Cara menjalankan
+Buka `index.html` di browser (perlu internet karena Bootstrap diambil dari CDN). Halaman kontak ada di `kontak.html`. Belum ada server, jadi data form tidak tersimpan.
+
+## Struktur folder
+- `index.html`: beranda, promo, produk, dan modal ketentuan pemesanan
+- `kontak.html`: form kontak
+- `css/style.css`: tampilan tambahan
+- `screenshots/`: hasil uji
+
+## Komponen yang dipakai
+| Komponen | Fungsi |
+|---|---|
+| Navbar | Menu Beranda, Produk, Kontak; diringkas menjadi tombol di layar kecil |
+| Grid | Kartu produk 3 kolom di desktop, 1 kolom di HP |
+| Alert | Promo Desember, bisa ditutup |
+| Card | Tiga produk dengan harga |
+| Modal | Ketentuan pemesanan |
+| Form | Nama, Email, Pesan (textarea) |
+
+## Jenis button
+| Button | Fungsi |
+|---|---|
+| `type="submit"` | Kirim: mengirim data form |
+| `type="button"` | Pesan Sekarang dan Detail membuka modal; tombol tutup menutup alert atau modal |
+
+## Aturan validasi
+| Aturan | Atribut HTML |
+|---|---|
+| Nama, Email, Pesan wajib diisi | `required` |
+| Email harus berformat email | `type="email"` |
+
+## Test case validasi
+Diuji otomatis di Chromium pada lebar 1280 px (desktop) dan 390 px (mobile), dengan hasil yang sama.
+
+| No | Field | Input uji | Hasil diharapkan | Hasil aktual |
+|---|---|---|---|---|
+| TC1 | Nama | Kosong | Ditolak | Ditolak (wajib diisi) |
+| TC2 | Email | "budi.contoh.com" | Ditolak | Ditolak (tidak ada @) |
+| TC3 | Email | "budi@contoh" | Ditolak | **Lolos, tidak sesuai harapan** |
+| TC4 | Pesan | Kosong | Ditolak | Ditolak (wajib diisi) |
+| TC5 | Semua | Form kosong | Ditolak | Ditolak (3 isian tidak valid) |
+| TC6 | Nama, Pesan | Spasi saja | Ditolak | **Lolos, tidak sesuai harapan** |
+| TC7 | Semua | Data benar | Diterima | Diterima |
+
+## Validasi yang tetap wajib di server
+Validasi browser mudah dilewati, jadi server wajib:
+- Memeriksa ulang field wajib dan format email.
+- Menolak isian yang hanya berisi spasi (TC6) dan membatasi panjang teks.
+- Membersihkan data dari XSS dan SQL injection, memakai token CSRF dan HTTPS.
+
+## Keputusan, masalah, dan solusi
+| Masalah | Solusi / keterangan |
+|---|---|
+| Form digabung dengan beranda | Dipindah ke `kontak.html` |
+| `action="#"` belum menyimpan data | Sementara; diganti URL backend nanti |
+| Email tanpa titik domain lolos (TC3) | Belum diperbaiki; bisa ditambah `pattern` |
+| Isian spasi lolos (TC6) | Belum diperbaiki; `pattern` atau pengecekan server |
+| Navbar dan footer ada di dua file | Perubahan harus dilakukan di keduanya |
+
+## Screenshot tampilan
+### Beranda
+Navbar, hero dengan tombol Pesan Sekarang, promo, dan awal daftar produk. Di HP, isi hero tersusun ke bawah.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/beranda-desktop.png" width="420"> | <img src="screenshots/beranda-mobile.png" width="220"> |
+
+### Beranda seluruh halaman
+Tiga kartu produk berjajar di desktop dan bertumpuk di HP, lalu footer.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/beranda-penuh-desktop.png" width="420"> | <img src="screenshots/beranda-penuh-mobile.png" width="220"> |
+
+### Modal ketentuan
+Muncul setelah Pesan Sekarang ditekan, berisi tiga ketentuan serta tombol Batal dan Saya Mengerti.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/modal-desktop.png" width="420"> | <img src="screenshots/modal-mobile.png" width="220"> |
+
+### Halaman kontak
+Form berada di tengah pada desktop dan selebar layar di HP.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/kontak-desktop.png" width="420"> | <img src="screenshots/kontak-mobile.png" width="220"> |
+
+### Menu mobile
+Tombol menu dibuka sehingga tautan Beranda, Produk, dan Kontak terlihat.
+
+<img src="screenshots/menu-mobile.png" width="220">
+
+## Screenshot skenario uji
+### TC1: Nama kosong
+Field Nama dikosongkan, dua isian lain diisi. Browser menahan pengiriman dan menampilkan pesan wajib isi di bawah Nama.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC1-desktop.png" width="420"> | <img src="screenshots/TC1-mobile.png" width="220"> |
+
+### TC2: Email tanpa @
+Email diisi "budi.contoh.com". Browser menolak dan menjelaskan bahwa tanda @ tidak ada.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC2-desktop.png" width="420"> | <img src="screenshots/TC2-mobile.png" width="220"> |
+
+### TC3: Email tanpa domain lengkap (lolos)
+Email diisi "budi@contoh". Gambar diambil sebelum tombol Kirim ditekan. Tidak muncul pesan error dan data terkirim, karena `type="email"` tidak mewajibkan titik pada domain.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC3-desktop.png" width="420"> | <img src="screenshots/TC3-mobile.png" width="220"> |
+
+### TC4: Pesan kosong
+Nama dan email benar, Pesan kosong. Pesan wajib isi muncul pada textarea.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC4-desktop.png" width="420"> | <img src="screenshots/TC4-mobile.png" width="220"> |
+
+### TC5: Form kosong
+Semua isian kosong. Ketiga isian tidak valid, tetapi browser hanya menampilkan pesan pada isian pertama (Nama).
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC5-desktop.png" width="420"> | <img src="screenshots/TC5-mobile.png" width="220"> |
+
+### TC6: Hanya spasi (lolos)
+Nama dan Pesan diisi spasi saja. Gambar diambil sebelum tombol Kirim ditekan. Data tetap terkirim karena `required` menganggap spasi sebagai isi.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC6-desktop.png" width="420"> | <img src="screenshots/TC6-mobile.png" width="220"> |
+
+### TC7: Data benar
+Semua isian benar (gambar sebelum dikirim). Form diterima dan dikirim.
+
+| Desktop | Mobile |
+|---|---|
+| <img src="screenshots/TC7-desktop.png" width="420"> | <img src="screenshots/TC7-mobile.png" width="220"> |
